@@ -1,6 +1,6 @@
 {
   "doe-geap-gea7": {
-    "failures": 0,
+    "failures": 1,
     "last_ok": "2026-12-07T07:30:31+00:00",
     "seen": [
       "https://doe.gov.ph/data/microgrid-mapping",
