@@ -1,7 +1,7 @@
 {
   "doe-geap-gea7": {
     "failures": 0,
-    "last_ok": "2026-12-21T07:31:01+00:00",
+    "last_ok": "2026-12-21T07:40:38+00:00",
     "seen": [
       "https://doe.gov.ph/data/microgrid-mapping",
       "https://doe.gov.ph/fuel-subsidy-program-participating-stations-as-of-15-june-2026",
@@ -109,7 +109,8 @@
       "https://doe.gov.ph/gea-2-bid-bulletin",
       "https://doe.gov.ph/gea-1-bid-bulletin-1-2",
       "https://doe.gov.ph/gea-2-advisory-1-2",
-      "https://doe.gov.ph/programs-and-services/plans"
+      "https://doe.gov.ph/programs-and-services/plans",
+      "https://doe.gov.ph/programs-and-services/energy-plans"
     ]
   },
   "test-hn": {
